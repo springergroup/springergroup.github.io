@@ -284,11 +284,11 @@
   type: paper
 
 # 1999 · PMID 10023771 · H-2Db glycopeptide
-- id: doi:10.1016/s1074-7613(00)80007-2
+- id: doi:10.1016/S1074-7613(00)80007-2
   type: paper
 
 # 1999 · PMID 10219233 · Primer vesicle budding
-- id: doi:10.1016/s0092-8674(00)80722-9
+- id: doi:10.1016/S0092-8674(00)80722-9
   type: paper
 
 # 1998 · PMID 9485452 · Fast association rates
@@ -298,4 +298,49 @@
 # 1998 · PMID 9685263 · COPII SNAREs
 - id: doi:10.1126/science.281.5377.698
   type: paper
+
+# ------------------------------------------------------------------
+# Entries that come in automatically from ORCID but should not be listed:
+# preprints of papers that are now published, Faculty Opinions
+# recommendations, a correction notice, and two broken journal-level links.
+
+# preprint of PCCP 2025 paper
+- id: doi:10.1101/2025.02.14.638288
+  remove: true
+
+# preprint of J Biol Chem 2022 paper
+- id: doi:10.1101/2021.05.26.445708
+  remove: true
+
+# preprint of J Cell Sci 2022 paper
+- id: doi:10.1101/2021.07.02.450866
+  remove: true
+
+# preprint of J Cell Sci 2021 paper
+- id: doi:10.1101/2020.11.17.386763
+  remove: true
+
+# Faculty Opinions recommendation
+- id: doi:10.3410/f.726221186.793516011
+  remove: true
+
+# Faculty Opinions recommendation
+- id: doi:10.3410/f.718240427.793489701
+  remove: true
+
+# Faculty Opinions recommendation
+- id: doi:10.3410/f.718011800.793489455
+  remove: true
+
+# correction notice
+- id: doi:10.1371/journal.pone.0203092
+  remove: true
+
+# broken journal-level link
+- id: issn:09414223
+  remove: true
+
+# broken journal-level link
+- id: issn:08926638
+  remove: true
 

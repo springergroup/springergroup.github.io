@@ -8,7 +8,7 @@ principal-investigator:
 
 postdoc:
   icon: fa-solid fa-glasses
-  description: Postdoctoral Researcher
+  description: Postdoctoral Fellow
 
 phd:
   icon: fa-solid fa-graduation-cap
@@ -17,6 +17,14 @@ phd:
 undergrad:
   icon: fa-solid fa-user-graduate
   description: Undergraduate Student
+
+technician:
+  icon: fa-solid fa-flask
+  description: Technician
+
+researcher:
+  icon: fa-solid fa-dna
+  description: Researcher
 
 programmer:
   icon: fa-solid fa-code

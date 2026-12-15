@@ -7,29 +7,31 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-users" %}Team
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+We are biochemists, cell biologists and biophysicists from many countries, working together
+in the Research II building on the Constructor University campus in Bremen.
 
 {% include section.html %}
 
-{% include list.html data="members" component="portrait" filter="role == 'pi'" %}
-{% include list.html data="members" component="portrait" filter="role != 'pi'" %}
+## Group leader
 
-{% include section.html background="images/background.jpg" dark=true %}
+{% include list.html data="members" component="portrait" filter="role == 'principal-investigator'" %}
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis
-nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+## Postdoctoral fellows and researchers
+
+{% include list.html data="members" component="portrait" filter="role == 'postdoc' || role == 'researcher'" %}
+
+## PhD students
+
+{% include list.html data="members" component="portrait" filter="role == 'phd'" %}
+
+## Technical staff
+
+{% include list.html data="members" component="portrait" filter="role == 'technician'" %}
 
 {% include section.html %}
 
-{% capture content %}
+## Join us
 
-{% include figure.html image="images/photo.jpg" %}
-{% include figure.html image="images/photo.jpg" %}
-{% include figure.html image="images/photo.jpg" %}
-
-{% endcapture %}
-
-{% include grid.html style="square" content=content %}
+We welcome applications from motivated PhD students and postdocs, and from Constructor
+University students looking for a BSc or MSc thesis project.
+Please [get in touch]({{ "contact" | relative_url }}) by email.
