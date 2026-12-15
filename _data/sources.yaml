@@ -1,23 +1,301 @@
-- id: doi:10.1371/journal.pcbi.1007128
+# Publications of the Springer group, listed by DOI.
+# Titles, authors and journals are filled in automatically.
+# To add a paper: copy one entry and change the DOI.
+# To hide a paper that comes in via ORCID: add an entry with its DOI and the line "remove: true".
+
+# 2026 · PMID 41479000 · Empty MHC Class I Protein Production.
+- id: doi:10.1007/978-1-0716-5092-9_2
   type: paper
-  description: Lorem ipsum _dolor_ **sit amet**, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-  date: 2020-12-4
-  image: https://journals.plos.org/ploscompbiol/article/figure/image?size=inline&id=info:doi/10.1371/journal.pcbi.1007128.g001&rev=2
-  buttons:
-    - type: manubot
-      link: https://greenelab.github.io/meta-review/
-    - type: source
-      text: Manuscript Source
-      link: https://github.com/greenelab/meta-review
-    - type: website
-      link: http://manubot.org/
-  tags:
-    - open science
-    - collaboration
-  repo: greenelab/meta-review
 
-- id: doi:10.1016/j.csbj.2020.05.017
-  image: https://ars.els-cdn.com/content/image/1-s2.0-S2001037020302804-gr1.jpg
+# 2026 · PMID 42483179 · Clinical MAPPs: a personalized healthcare-driven assay for the direct 
+- id: doi:10.3389/fimmu.2026.1879253
+  type: paper
 
-- id: doi:10.7554/eLife.32822
-  image: https://iiif.elifesciences.org/lax:32822%2Felife-32822-fig8-v3.tif/full/863,/0/default.webp
+# 2025 · PMID 40304431 · X-ray spectroscopy meets native mass spectrometry: probing gas-phase p
+- id: doi:10.1039/d5cp00604j
+  type: paper
+
+# 2025 · PMID 41067637 · Surface emergence and persistence of MHC class I free heavy chains.
+- id: doi:10.1016/j.jbc.2025.110799
+  type: paper
+
+# 2025 · PMID 41472743 · How conformational changes near the F pocket of MHC class I proteins m
+- id: doi:10.3389/fimmu.2025.1689803
+  type: paper
+
+# 2024 · PMID 38580838 · Peptide vaccines get an OS update.
+- id: doi:10.1038/s41589-024-01608-2
+  type: paper
+
+# 2024 · PMID 39487861 · New insights into the immunomodulatory potential of sialic acid on mon
+- id: doi:10.1007/s00262-024-03863-7
+  type: paper
+
+# 2023 · PMID 36987655 · EULAR study group on 'MHC-I-opathy': identifying disease-overarching m
+- id: doi:10.1136/ard-2022-222852
+  type: paper
+
+# 2023 · PMID 37759665 · Expanding the MAPPs Assay to Accommodate MHC-II Pan Receptors for Impr
+- id: doi:10.3390/biology12091265
+  type: paper
+
+# 2022 · PMID 34896924 · Reply to "Identification of thermodynamic quantities of the stability 
+- id: doi:10.1016/j.molimm.2021.12.002
+  type: paper
+
+# 2022 · PMID 34968463 · The P5-type ATPase ATP13A1 modulates major histocompatibility complex 
+- id: doi:10.1016/j.jbc.2021.101542
+  type: paper
+
+# 2022 · PMID 35393611 · Dissociation of β2m from MHC class I triggers formation of noncovalent
+- id: doi:10.1242/jcs.259498
+  type: paper
+
+# 2022 · PMID 35606511 · Opening opportunities for K_d_ determination and screening of MHC pept
+- id: doi:10.1038/s42003-022-03366-0
+  type: paper
+
+# 2022 · PMID 35647522 · Homotypic and heterotypic in cis associations of MHC class I molecules
+- id: doi:10.1016/j.crimmu.2022.05.001
+  type: paper
+
+# 2022 · PMID 35705051 · Primary and secondary functions of HLA-E are determined by stability a
+- id: doi:10.1016/j.celrep.2022.110959
+  type: paper
+
+# 2022 · PMID 36042776 · Rapid peptide exchange on MHC class I by small molecules elucidates dy
+- id: doi:10.1016/j.crimmu.2022.08.002
+  type: paper
+
+# 2022 · PMID 36258668 · Fast peptide exchange on major histocompatibility complex class I mole
+- id: doi:10.1002/pro.4478
+  type: paper
+
+# 2021 · PMID 33953265 · FoldAffinity: binding affinities from nDSF experiments.
+- id: doi:10.1038/s41598-021-88985-z
+  type: paper
+
+# 2021 · PMID 33993034 · Venus flytrap or pas de trois? The dynamics of MHC class I molecules.
+- id: doi:10.1016/j.coi.2021.04.004
+  type: paper
+
+# 2021 · PMID 34085696 · The murine cytomegalovirus immunoevasin gp40/m152 inhibits NKG2D recep
+- id: doi:10.1242/jcs.257428
+  type: paper
+
+# 2021 · PMID 34091103 · Peptide-MHC I complex stability measured by nanoscale differential sca
+- id: doi:10.1016/j.molimm.2021.04.028
+  type: paper
+
+# 2021 · PMID 34208608 · Trace Amine-Associated Receptor 1 Trafficking to Cilia of Thyroid Epit
+- id: doi:10.3390/cells10061518
+  type: paper
+
+# 2021 · PMID 34391569 · Editorial overview: Nature repeating itself: conformational flexibilit
+- id: doi:10.1016/j.coi.2021.07.008
+  type: paper
+
+# 2020 · PMID 32161266 · Structures of peptide-free and partially loaded MHC class I molecules 
+- id: doi:10.1038/s41467-020-14862-4
+  type: paper
+
+# 2020 · PMID 32164343 · MHC Class I Stability is Modulated by Cell Surface Sialylation in Huma
+- id: doi:10.3390/pharmaceutics12030249
+  type: paper
+
+# 2020 · PMID 32910988 · Significance of nuclear cathepsin V in normal thyroid epithelial and c
+- id: doi:10.1016/j.bbamcr.2020.118846
+  type: paper
+
+# 2020 · PMID 33266306 · Procathepsin V Is Secreted in a TSH Regulated Manner from Human Thyroi
+- id: doi:10.3390/ijms21239140
+  type: paper
+
+# 2019 · PMID 30808808 · Successive crystal structure snapshots suggest the basis for MHC class
+- id: doi:10.1073/pnas.1807656116
+  type: paper
+
+# 2019 · PMID 31324690 · Empty peptide-receptive MHC class I molecules for efficient detection 
+- id: doi:10.1126/sciimmunol.aau9039
+  type: paper
+
+# 2019 · PMID 31324691 · High-throughput peptide-MHC complex generation and kinetic screenings 
+- id: doi:10.1126/sciimmunol.aav0860
+  type: paper
+
+# 2018 · PMID 29874591 · Cytomegalovirus gp40/m152 Uses TMED10 as ER Anchor to Retain MHC Class
+- id: doi:10.1016/j.celrep.2018.05.017
+  type: paper
+
+# 2018 · PMID 30028867 · Comparative validation of a microcapsule-based immunoassay for the det
+- id: doi:10.1371/journal.pone.0201009
+  type: paper
+
+# 2018 · PMID 30071035 · Distinct mechanisms survey the structural integrity of HLA-B*27:05 int
+- id: doi:10.1371/journal.pone.0200811
+  type: paper
+
+# 2018 · PMID 30180933 · A two-hybrid antibody micropattern assay reveals specific in cis inter
+- id: doi:10.7554/eLife.34150
+  type: paper
+
+# 2018 · PMID 32624894 · Protein micropatterns printed on glass: Novel tools for protein-ligand
+- id: doi:10.1002/elsc.201700010
+  type: paper
+
+# 2017 · PMID 28151581 · Specific Capture of Peptide-Receptive Major Histocompatibility Complex
+- id: doi:10.1002/smll.201602974
+  type: paper
+
+# 2017 · PMID 28290659 · Protein A Functionalized Polyelectrolyte Microcapsules as a Universal 
+- id: doi:10.1021/acsami.7b01313
+  type: paper
+
+# 2016 · PMID 26527401 · The murine cytomegalovirus immunoevasin gp40 binds MHC class I molecul
+- id: doi:10.1242/jcs.175620
+  type: paper
+
+# 2016 · PMID 27664280 · TAP-Dependent and -Independent Peptide Import into Dendritic Cell Phag
+- id: doi:10.4049/jimmunol.1501925
+  type: paper
+
+# 2015 · PMID 25146482 · Coupling between side chain interactions and binding pocket flexibilit
+- id: doi:10.1016/j.molimm.2014.07.021
+  type: paper
+
+# 2015 · PMID 25535340 · Dipeptides catalyze rapid peptide exchange on MHC class I molecules.
+- id: doi:10.1073/pnas.1418690112
+  type: paper
+
+# 2015 · PMID 25615938 · F pocket flexibility influences the tapasin dependence of two differen
+- id: doi:10.1002/eji.201445307
+  type: paper
+
+# 2015 · PMID 25753898 · Release from endoplasmic reticulum matrix proteins controls cell surfa
+- id: doi:10.1111/tra.12279
+  type: paper
+
+# 2015 · PMID 25771183 · Transport and quality control of MHC class I molecules in the early se
+- id: doi:10.1016/j.coi.2015.02.009
+  type: paper
+
+# 2015 · PMID 25782992 · Dissociation of β2-microglobulin determines the surface quality contro
+- id: doi:10.1096/fj.14-268094
+  type: paper
+
+# 2015 · PMID 26270965 · The Carboxy Terminus of the Ligand Peptide Determines the Stability of
+- id: doi:10.1371/journal.pone.0135421
+  type: paper
+
+# 2015 · PMID 26416272 · Mechanistic Basis for Epitope Proofreading in the Peptide-Loading Comp
+- id: doi:10.4049/jimmunol.1501515
+  type: paper
+
+# 2014 · PMID 24479619 · Regulated oligomerization induces uptake of a membrane protein into CO
+- id: doi:10.1111/tra.12157
+  type: paper
+
+# 2014 · PMID 24778449 · Endoplasmic reticulum targeting alters regulation of expression and an
+- id: doi:10.4049/jimmunol.1300631
+  type: paper
+
+# 2014 · PMID 24806963 · Peptide-independent stabilization of MHC class I molecules breaches ce
+- id: doi:10.1242/jcs.145334
+  type: paper
+
+# 2014 · PMID 25367008 · Pulse-chase analysis for studying protein synthesis and maturation.
+- id: doi:10.1002/0471140864.ps3003s78
+  type: paper
+
+# 2013 · PMID 23329484 · Determining the activity of the transporter associated with antigen pr
+- id: doi:10.1007/978-1-62703-218-6_11
+  type: paper
+
+# 2013 · PMID 23391462 · Not all empty MHC class I molecules are molten globules: tryptophan fl
+- id: doi:10.1016/j.molimm.2013.01.004
+  type: paper
+
+# 2013 · PMID 23419773 · Investigating MHC class I folding and trafficking with pulse-chase exp
+- id: doi:10.1016/j.molimm.2012.11.001
+  type: paper
+
+# 2013 · PMID 24003162 · Dipeptides promote folding and peptide binding of MHC class I molecule
+- id: doi:10.1073/pnas.1308672110
+  type: paper
+
+# 2011 · PMID 21836024 · Tapasin dependence of MHC class I
+- id: doi:10.1096/fj.11-190249
+  type: paper
+
+# 2010 · PMID 19910050 · Peptide binding new avenues
+- id: doi:10.1016/j.molimm.2009.10.008
+  type: paper
+
+# 2010 · PMID 20017190 · Tapasin edits peptides
+- id: doi:10.1002/eji.200939342
+  type: paper
+
+# 2010 · PMID 20882557 · Retrieval of a metabolite
+- id: doi:10.1002/smll.200901997
+  type: paper
+
+# 2010 · PMID 21098634 · TAP post-ER
+- id: doi:10.1242/jcs.060632
+  type: paper
+
+# 2009 · PMID 18767126 · MHC II MD
+- id: doi:10.1002/bip.21078
+  type: paper
+
+# 2009 · PMID 19362740 · Mechanism of tapasin simulation
+- id: doi:10.1016/j.molimm.2009.02.032
+  type: paper
+
+# 2009 · PMID 19644923 · Controlled intracellular release
+- id: doi:10.1002/smll.200900809
+  type: paper
+
+# 2008 · PMID 18639935 · Differential tapasin dependence MD
+- id: doi:10.1016/j.molimm.2008.06.009
+  type: paper
+
+# 2007 · PMID 17242432 · Comparative MD
+- id: doi:10.1110/ps.062568407
+  type: paper
+
+# 2007 · PMID 17656363 · Peptide-receptive cycle
+- id: doi:10.1074/jbc.M701721200
+  type: paper
+
+# 2004 · PMID 15454423 · Conformational flexibility
+- id: doi:10.1529/biophysj.104.044743
+  type: paper
+
+# 2004 · PMID 15493870 · Tapasin and other chaperones
+- id: doi:10.1515/BC.2004.100
+  type: paper
+
+# 2001 · PMID 11535824 · Sec23/24
+- id: doi:10.1073/pnas.191359398
+  type: paper
+
+# 2000 · PMID 10737764 · p24
+- id: doi:10.1073/pnas.070044097
+  type: paper
+
+# 1999 · PMID 10023771 · H-2Db glycopeptide
+- id: doi:10.1016/s1074-7613(00)80007-2
+  type: paper
+
+# 1999 · PMID 10219233 · Primer vesicle budding
+- id: doi:10.1016/s0092-8674(00)80722-9
+  type: paper
+
+# 1998 · PMID 9485452 · Fast association rates
+- id: doi:10.1021/bi9717441
+  type: paper
+
+# 1998 · PMID 9685263 · COPII SNAREs
+- id: doi:10.1126/science.281.5377.698
+  type: paper
+

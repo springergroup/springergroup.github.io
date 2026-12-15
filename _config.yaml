@@ -1,18 +1,16 @@
 # site properties and page defaults
 title: Springer Group
 subtitle: MHC class I biology · Constructor University Bremen
-description: The Springer research group at Constructor University Bremen studies the biosynthesis, assembly and membrane dynamics of MHC class I molecules.header: images/background.jpg
+description: The Springer research group at Constructor University Bremen studies the biosynthesis, assembly and membrane dynamics of MHC class I molecules.
+header: images/background.jpg
 footer: images/background.jpg
 proofer: false
 
 # site social media and other links
 links:
-  email: contact@springergroup.com
-  orcid: 0000-0001-8713-9213
-  google-scholar: ETJoidYAAAAJ
-  github: springergroup
-  twitter: springergroup
-  youtube: springergroup
+  email: sspringer@constructor.university
+  orcid: 0000-0002-5527-6149
+  google-scholar: gmiduncAAAAJ
 
 ### jekyll settings
 
