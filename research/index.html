@@ -86,22 +86,22 @@
 
 <link rel="alternate" type="application/rss+xml" href="https://springergroup.github.io/feed.xml">
 
-  <!-- Google Fonts -->
-<!-- automatically get url from fonts used in theme file -->
-
-<link rel="preconnect" href="https://fonts.gstatic.com">
-<link href="https://fonts.googleapis.com/css2?display=swap&&family=Barlow:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600&amp;family=Roboto+Mono:ital,wght@0,200;0,400;0,500;0,600;1,200;1,400;1,500;1,600" rel="stylesheet">
+  <!--
+  Fonts and icons are served from this site itself (assets/third-party),
+  so that visitors' browsers do not contact Google Fonts or Font Awesome servers.
+-->
+<link href="/assets/third-party/fonts.css" rel="stylesheet">
 
 <!-- Font Awesome icons (load asynchronously due to size) -->
 
-<link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet" media="none" onload="this.removeAttribute('media'); this.onload = null;">
+<link href="/assets/third-party/fontawesome/css/all.min.css" rel="stylesheet" media="none" onload="this.removeAttribute('media'); this.onload = null;">
 <noscript>
-  <link href="https://use.fontawesome.com/releases/v6.7.0/css/all.css" rel="stylesheet">
+  <link href="/assets/third-party/fontawesome/css/all.min.css" rel="stylesheet">
 </noscript>
 
   <!-- third party styles -->
 <!-- https://stylishthemes.github.io/Syntax-Themes/pygments/ -->
-<link href="https://cdn.jsdelivr.net/gh/StylishThemes/Syntax-Themes/pygments/css-github/pygments-tomorrow-night-eighties.css" rel="stylesheet">
+<link href="/assets/third-party/css/pygments-tomorrow-night-eighties.css" rel="stylesheet">
 
 <!-- include all sass in styles folder -->
 
@@ -346,9 +346,10 @@
 
 
   <!-- third party scripts -->
-<script src="https://unpkg.com/@popperjs/core@2" defer></script>
-<script src="https://unpkg.com/tippy.js@6" defer></script>
-<script src="https://unpkg.com/mark.js@8" defer></script>
+<!-- served from this site itself (assets/third-party) -->
+<script src="/assets/third-party/js/popper.min.js" defer></script>
+<script src="/assets/third-party/js/tippy-bundle.umd.min.js" defer></script>
+<script src="/assets/third-party/js/mark.min.js" defer></script>
 
 <!-- include all js in scripts folder -->
 
@@ -3514,6 +3515,16 @@ biophysical binding assays, protein micropatterning, and molecular simulation.</
 
 
     
+  </div>
+
+  <div>
+    Private website of Sebastian Springer – not an official website of Constructor University
+  </div>
+
+  <div>
+    <a href="/imprint">Imprint / Impressum</a>
+      |  
+    <a href="/privacy">Privacy / Datenschutz</a>
   </div>
 
   <div>
