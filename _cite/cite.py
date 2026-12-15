@@ -109,6 +109,22 @@ for a in range(0, len(sources)):
             sources[b] = {}
 sources = [entry for entry in sources if entry]
 
+# remove sources without id whose title matches an entry flagged "remove"
+# (for orcid works that have no doi or other citable id)
+removed_titles = [
+    get_safe(source, "title", "").strip().lower()
+    for source in sources
+    if get_safe(source, "remove", False) == True
+    and not get_safe(source, "id", "")
+    and get_safe(source, "title", "")
+]
+sources = [
+    source
+    for source in sources
+    if get_safe(source, "id", "")
+    or get_safe(source, "title", "").strip().lower() not in removed_titles
+]
+
 
 log(f"{len(sources)} total source(s) to cite")
 

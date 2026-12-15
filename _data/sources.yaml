@@ -344,3 +344,6 @@
 - id: issn:08926638
   remove: true
 
+# conference paper without DOI (removed by title)
+- title: A versatile micropatterning approach for studying live cell signalling events
+  remove: true

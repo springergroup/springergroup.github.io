@@ -113,9 +113,19 @@ def main(entry):
             # get publisher
             publisher = first(lambda s: get_safe(s, "journal-title.value", ""))
 
-            # get date
+            # get publication date (year, month, day as entered in orcid)
+            def publication_date(s):
+                year = get_safe(s, "publication-date.year.value", "")
+                if not year:
+                    return ""
+                month = get_safe(s, "publication-date.month.value", "") or "01"
+                day = get_safe(s, "publication-date.day.value", "") or "01"
+                return f"{year}-{month}-{day}"
+
+            # get date, preferring publication date over record dates
             date = (
-                get_safe(work, "last-modified-date.value")
+                first(publication_date)
+                or get_safe(work, "last-modified-date.value")
                 or first(lambda s: get_safe(s, "last-modified-date.value"))
                 or get_safe(work, "created-date.value")
                 or first(lambda s: get_safe(s, "created-date.value"))
