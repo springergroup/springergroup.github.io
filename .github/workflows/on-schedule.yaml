@@ -21,4 +21,10 @@ jobs:
     uses: ./.github/workflows/update-citations.yaml
     secrets: inherit
     with:
-      open-pr: true
+      # commit new citations directly instead of opening a pull request
+      open-pr: false
+
+  build-site:
+    # publish the site with the updated citations
+    needs: update-citations
+    uses: ./.github/workflows/build-site.yaml
