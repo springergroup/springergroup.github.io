@@ -538,14 +538,6 @@
   plugin: sources.py
   file: sources.yaml
   type: paper
-- title: A versatile micropatterning approach for studying live cell signalling events
-  publisher: 23rd International Conference on Miniaturized Systems for Chemistry and
-    Life Sciences, MicroTAS 2019
-  date: '2023-11-12'
-  link: http://www.scopus.com/inward/record.url?eid=2-s2.0-85094967888&partnerID=MN8TOARS
-  orcid: 0000-0002-5527-6149
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1073/pnas.1807656116
   title: Successive crystal structure snapshots suggest the basis for MHC class I
     peptide loading and editing by tapasin
@@ -1483,7 +1475,7 @@
   file: sources.yaml
   type: paper
 - title: Ubiquitin-dependent protein degradation.
-  date: '2022-05-23'
+  date: '1993-01-01'
   link: http://europepmc.org/abstract/AGR/IND20376879
   orcid: 0000-0002-5527-6149
   plugin: orcid.py
