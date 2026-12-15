@@ -5,6 +5,6 @@
 
   # springergroup's Website
 
-  Visit **[website URL](#)** 🚀
+  Visit **[springergroup.github.io](https://springergroup.github.io)** 🚀
 
   _Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs)_
