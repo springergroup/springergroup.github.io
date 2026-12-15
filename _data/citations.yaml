@@ -15,47 +15,6 @@
   plugin: sources.py
   file: sources.yaml
   type: paper
-- id: doi:10.1101/2025.02.14.638288
-  title: 'X-ray Spectroscopy Meets Native Mass Spectrometry: Probing Gas-phase Protein
-    Complexes'
-  authors:
-  - Jocky C. K. Kung
-  - "Alan K\xE1dek"
-  - "Knut K\xF6lbel"
-  - Steffi Bandelow
-  - Sadia Bari
-  - Jens Buck
-  - Carl Caleman
-  - Jan Commandeur
-  - "Tomislav Damjanovi\u0107"
-  - "Simon D\xF6rner"
-  - Karim Fahmy
-  - Lara Flacht
-  - Johannes Heidemann
-  - Khon Huynh
-  - Janine-Denise Kopicki
-  - Boris Krichel
-  - "Julia Lockhauserb\xE4umer"
-  - Kristina Lorenzen
-  - Yinfei Lu
-  - Ronja Pogan
-  - Jasmin Rehmann
-  - Kira Schamoni-Kast
-  - Lucas Schwob
-  - Lutz Schweikhard
-  - Sebastian Springer
-  - Pamela H.W. Svensson
-  - Florian Simke
-  - Florian Trinter
-  - Sven Toleikis
-  - Thomas Kierspel
-  - Charlotte Uetrecht
-  publisher: openRxiv
-  date: '2025-02-16'
-  link: https://doi.org/hcxfdp
-  orcid: 0000-0002-5527-6149
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1007/s00262-024-03863-7
   title: New insights into the immunomodulatory potential of sialic acid on monocyte-derived
     dendritic cells
@@ -378,55 +337,6 @@
   plugin: sources.py
   file: sources.yaml
   type: paper
-- id: doi:10.1101/2021.05.26.445708
-  title: "The P\n                  <sub>5</sub>\n                  -ATPase ATP13A1\
-    \ modulates MR1-mediated antigen presentation"
-  authors:
-  - Corinna A. Kulicke
-  - Erica De Zan
-  - Zeynep Hein
-  - Claudia Gonzalez-Lopez
-  - Swapnil Ghanwat
-  - Natacha Veerapen
-  - Gurdyal S. Besra
-  - Paul Klenerman
-  - John C. Christianson
-  - Sebastian Springer
-  - Sebastian Nijman
-  - Vincenzo Cerundolo
-  - Mariolina Salio
-  publisher: openRxiv
-  date: '2021-05-27'
-  link: https://doi.org/hcxfd5
-  orcid: 0000-0002-5527-6149
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.1101/2021.07.02.450866
-  title: "Dissociation of \u03B2\n                  <sub>2</sub>\n               \
-    \   m from MHC Class I Triggers Formation of Noncovalent, Transient Heavy Chain\
-    \ Dimers"
-  authors:
-  - Cindy Dirscherl
-  - "Sara L\xF6chte"
-  - Zeynep Hein
-  - Janine-Denise Kopicki
-  - Antonia Regina Harders
-  - Noemi Linden
-  - Andreas Karner
-  - Johannes Preiner
-  - Julian Weghuber
-  - Maria Garcia-Alai
-  - Charlotte Uetrecht
-  - Martin Zacharias
-  - Jacob Piehler
-  - Peter Lanzerstorfer
-  - Sebastian Springer
-  publisher: openRxiv
-  date: '2021-07-03'
-  link: https://doi.org/gszzjw
-  orcid: 0000-0002-5527-6149
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1016/j.coi.2021.07.008
   title: 'Editorial overview: Nature repeating itself: conformational flexibility
     determines MHC class I and class II epitope selection'
@@ -514,23 +424,6 @@
   plugin: sources.py
   file: sources.yaml
   type: paper
-- id: doi:10.1101/2020.11.17.386763
-  title: "The MCMV immunoevasin gp40/\n                  <i>m152</i>\n           \
-    \       inhibits NKG2D receptor RAE-1\u03B3 by intracellular retention and cell\
-    \ surface masking"
-  authors:
-  - Natalia Lis
-  - Zeynep Hein
-  - Swapnil S. Ghanwat
-  - Venkat Raman Ramnarayan
-  - Benedict J. Chambers
-  - Sebastian Springer
-  publisher: openRxiv
-  date: '2020-11-17'
-  link: https://doi.org/g9jn4v
-  orcid: 0000-0002-5527-6149
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1038/s41467-020-14862-4
   title: Structures of peptide-free and partially loaded MHC class I molecules reveal
     mechanisms of peptide selection
@@ -739,20 +632,6 @@
   orcid: 0000-0002-5527-6149
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.1371/journal.pone.0203092
-  title: 'Correction: Distinct mechanisms survey the structural integrity of HLA-B*27:05
-    intracellularly and at the surface'
-  authors:
-  - Zeynep Hein
-  - Britta Borchert
-  - Esam Tolba Abualrous
-  - Sebastian Springer
-  publisher: PLOS ONE
-  date: '2018-08-27'
-  link: https://doi.org/hcxffc
-  orcid: 0000-0002-5527-6149
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1016/j.celrep.2018.05.017
   title: Cytomegalovirus gp40/m152 Uses TMED10 as ER Anchor to Retain MHC Class I
   authors:
@@ -832,18 +711,6 @@
   plugin: sources.py
   file: sources.yaml
   type: paper
-- id: doi:10.3410/f.726221186.793516011
-  title: Faculty Opinions recommendation of Detection, phenotyping, and quantification
-    of antigen-specific T cells using a peptide-MHC dodecamer.
-  authors:
-  - Sebastian Springer
-  publisher: "Faculty Opinions \u2013 Post-Publication Peer Review of the Biomedical\
-    \ Literature"
-  date: '2016-03-23'
-  link: https://doi.org/hcxffg
-  orcid: 0000-0002-5527-6149
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1242/jcs.175620
   title: The murine cytomegalovirus immunoevasin gp40 binds MHC class I molecules
     to retain them in the early secretory pathway
@@ -1055,31 +922,6 @@
   plugin: sources.py
   file: sources.yaml
   type: paper
-- id: doi:10.3410/f.718240427.793489701
-  title: Faculty Opinions recommendation of Interaction pattern of Arg 62 in the A-pocket
-    of differentially disease-associated HLA-B27 subtypes suggests distinct TCR binding
-    modes.
-  authors:
-  - Sebastian Springer
-  publisher: "Faculty Opinions \u2013 Post-Publication Peer Review of the Biomedical\
-    \ Literature"
-  date: '2014-01-17'
-  link: https://doi.org/hcxffm
-  orcid: 0000-0002-5527-6149
-  plugin: orcid.py
-  file: orcid.yaml
-- id: doi:10.3410/f.718011800.793489455
-  title: Faculty Opinions recommendation of A pH-regulated quality control cycle for
-    surveillance of secretory protein assembly.
-  authors:
-  - Sebastian Springer
-  publisher: "Faculty Opinions \u2013 Post-Publication Peer Review of the Biomedical\
-    \ Literature"
-  date: '2014-01-10'
-  link: https://doi.org/hcxffn
-  orcid: 0000-0002-5527-6149
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1074/jbc.M113.515767
   title: A Novel Family of Human Leukocyte Antigen Class II Receptors May Have Its
     Origin in Archaic Human Species
@@ -1147,15 +989,6 @@
   plugin: sources.py
   file: sources.yaml
   type: paper
-- id: issn:09414223
-  title: Making sure you're not a bot!
-  authors: []
-  publisher: ''
-  date: ''
-  link: https://portal.issn.org/resource/ISSN/09414223
-  orcid: 0000-0002-5527-6149
-  plugin: orcid.py
-  file: orcid.yaml
 - id: doi:10.1002/eji.201343456
   title: "Proline substitution independently enhances <scp>H</scp>\u20102<scp>D</scp><sup>b</sup>\
     \ complex stabilization and <scp>TCR</scp> recognition of melanoma\u2010associated\
@@ -1593,8 +1426,9 @@
   date: '1999-04-01'
   link: https://doi.org/fhjsxx
   orcid: 0000-0002-5527-6149
-  plugin: orcid.py
-  file: orcid.yaml
+  plugin: sources.py
+  file: sources.yaml
+  type: paper
 - id: doi:10.1016/S1074-7613(00)80007-2
   title: Crystal Structures of Two H-2Db/Glycopeptide Complexes Suggest a Molecular
     Basis for CTL Cross-Reactivity
@@ -1616,8 +1450,9 @@
   date: '1999-01-01'
   link: https://doi.org/bp54nr
   orcid: 0000-0002-5527-6149
-  plugin: orcid.py
-  file: orcid.yaml
+  plugin: sources.py
+  file: sources.yaml
+  type: paper
 - id: doi:10.1126/science.281.5377.698
   title: Nucleation of COPII Vesicular Coat Complex by Endoplasmic Reticulum to Golgi
     Vesicle SNAREs
@@ -1647,15 +1482,6 @@
   plugin: sources.py
   file: sources.yaml
   type: paper
-- id: issn:08926638
-  title: Making sure you're not a bot!
-  authors: []
-  publisher: ''
-  date: ''
-  link: https://portal.issn.org/resource/ISSN/08926638
-  orcid: 0000-0002-5527-6149
-  plugin: orcid.py
-  file: orcid.yaml
 - title: Ubiquitin-dependent protein degradation.
   date: '2022-05-23'
   link: http://europepmc.org/abstract/AGR/IND20376879
@@ -1747,41 +1573,6 @@
   publisher: Frontiers in Immunology
   date: '2025-12-15'
   link: https://doi.org/hcxfft
-  type: paper
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.1016/s1074-7613(00)80007-2
-  title: Crystal Structures of Two H-2Db/Glycopeptide Complexes Suggest a Molecular
-    Basis for CTL Cross-Reactivity
-  authors:
-  - Ann Glithero
-  - Jose Tormo
-  - John S Haurum
-  - Gemma Arsequell
-  - Gregorio Valencia
-  - Jon Edwards
-  - Sebastian Springer
-  - Alain Townsend
-  - Ya-Lan Pao
-  - Mark Wormald
-  - Raymond A Dwek
-  - E.Yvonne Jones
-  - Tim Elliott
-  publisher: Immunity
-  date: '1999-01-01'
-  link: https://doi.org/bp54nr
-  type: paper
-  plugin: sources.py
-  file: sources.yaml
-- id: doi:10.1016/s0092-8674(00)80722-9
-  title: A Primer on Vesicle Budding
-  authors:
-  - Sebastian Springer
-  - Anne Spang
-  - Randy Schekman
-  publisher: Cell
-  date: '1999-04-01'
-  link: https://doi.org/fhjsxx
   type: paper
   plugin: sources.py
   file: sources.yaml
