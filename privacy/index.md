@@ -1,8 +1,305 @@
 ---
-title: Privacy
+title: Datenschutz / Privacy
 ---
 
-# Privacy notice (Datenschutzerklärung)
+<a id="deutsch"></a>
+
+**Deutsch** · [English](#english)
+
+# Datenschutzerklärung
+
+Diese Datenschutzerklärung informiert Sie über die Verarbeitung personenbezogener Daten
+auf dieser Website gemäß Art. 13 und 14 der EU-Datenschutz-Grundverordnung (DSGVO), dem
+Bundesdatenschutzgesetz (BDSG) und dem Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz
+(TDDDG).
+
+**Zusammenfassung.** Diese Website verwendet keine Cookies, kein Tracking, keine
+Webanalyse, keine Werbung, keine Social-Media-Plugins und keine eingebetteten Inhalte
+anderer Anbieter. Alle Schriftarten, Icons und Skripte werden von dieser Website selbst
+ausgeliefert. Die einzigen personenbezogenen Daten, die bei Ihrem Besuch verarbeitet
+werden, sind die technischen Verbindungsdaten, die der Hosting-Anbieter GitHub erfasst,
+um die Seiten auszuliefern. Wenn Sie uns eine E-Mail schreiben, verarbeiten wir Ihre
+Nachricht, um sie zu beantworten. Die Einzelheiten folgen unten.
+
+## 1. Verantwortlicher
+
+Verantwortlicher für die Datenverarbeitung auf dieser Website im Sinne von Art. 4 Nr. 7
+DSGVO ist:
+
+Sebastian Springer  
+c/o Constructor University Bremen gGmbH  
+Research II, Raum 111  
+Campus Ring 1  
+28759 Bremen  
+Deutschland
+
+Telefon: +49 421 200-3243  
+E-Mail: [sspringer@constructor.university](mailto:sspringer@constructor.university)
+
+Diese Website wird privat von Sebastian Springer betrieben. Sie ist keine offizielle
+Website der Constructor University Bremen gGmbH, und die Universität ist nicht
+Verantwortliche für die in dieser Erklärung beschriebenen Verarbeitungen. Weitere
+Angaben finden Sie im [Impressum]({{ "imprint" | relative_url }}).
+
+## 2. Datenschutzbeauftragter
+
+Als Privatperson, die eine nicht kommerzielle Website betreibt, ist der Verantwortliche
+nicht verpflichtet, einen Datenschutzbeauftragten zu benennen (Art. 37 DSGVO, § 38 BDSG),
+und hat keinen benannt. Bei allen Fragen zum Datenschutz auf dieser Website wenden Sie
+sich bitte direkt an den Verantwortlichen unter der oben genannten Anschrift.
+
+## 3. Übersicht der Verarbeitungen
+
+| Verarbeitung | Daten | Zweck | Rechtsgrundlage | Speicherdauer |
+| --- | --- | --- | --- | --- |
+| Bereitstellung der Website (Hosting durch GitHub) | IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Referrer, Browser und Betriebssystem | Auslieferung der Seiten, Sicherheit und Stabilität des Dienstes | Art. 6 Abs. 1 lit. f DSGVO | Wird von GitHub festgelegt (siehe Abschnitt 4) |
+| Einstellung heller/dunkler Modus | Ihre gewählte Einstellung, nur in Ihrem Browser gespeichert | Speichern des von Ihnen gewählten Anzeigemodus | § 25 Abs. 2 Nr. 2 TDDDG | Bis Sie sie in Ihrem Browser löschen |
+| Kontakt per E-Mail | E-Mail-Adresse, Name, Inhalt der Nachricht, Datum und Uhrzeit | Beantwortung Ihrer Anfrage | Art. 6 Abs. 1 lit. b oder f DSGVO | Bis zur Erledigung der Anfrage, sofern keine gesetzliche Aufbewahrungspflicht besteht |
+| Namen und Angaben der Gruppenmitglieder | Name, Funktion, Foto und Kurzbiografie | Vorstellung der Arbeitsgruppe | Art. 6 Abs. 1 lit. a DSGVO | Bis zum Widerruf der Einwilligung |
+| Autorennamen in der Publikationsliste | Namen von Autorinnen, Autoren und Mitautoren wie veröffentlicht | Darstellung der Forschungsergebnisse der Arbeitsgruppe | Art. 6 Abs. 1 lit. f DSGVO | Solange die Publikation aufgeführt ist |
+
+## 4. Hosting durch GitHub Pages
+
+### 4.1 Anbieter
+
+Diese Website wird bei GitHub Pages gehostet, einem Dienst der GitHub, Inc., 88 Colin P.
+Kelly Jr. Street, San Francisco, CA 94107, USA („GitHub"). Die Website besteht
+ausschließlich aus statischen Seiten; es gibt keine Datenbank, kein Benutzerkonto, keine
+Anmeldung, keine Kommentarfunktion und kein Kontaktformular.
+
+### 4.2 Verarbeitete Daten
+
+Wenn Sie diese Website besuchen, übermittelt Ihr Browser automatisch technische
+Informationen an die Server von GitHub. Nach Angaben von GitHub werden die IP-Adressen der
+Besucherinnen und Besucher von GitHub-Pages-Websites zu Sicherheitszwecken protokolliert
+und gespeichert, unabhängig davon, ob sie ein GitHub-Konto haben. Folgende Daten können
+verarbeitet werden:
+
+- die IP-Adresse des anfragenden Geräts,
+- Datum und Uhrzeit der Anfrage,
+- die Adresse (URL) der angeforderten Seite oder Datei,
+- die Website, von der aus die Anfrage erfolgte (Referrer),
+- die übertragene Datenmenge und der Status der Anfrage,
+- Informationen über den verwendeten Browser und das Betriebssystem.
+
+### 4.3 Zweck und Rechtsgrundlage
+
+Die Verarbeitung ist technisch erforderlich, um die Website an Ihren Browser
+auszuliefern und die Sicherheit und Stabilität des Dienstes zu gewährleisten,
+insbesondere um Angriffe zu erkennen und abzuwehren. Rechtsgrundlage ist Art. 6 Abs. 1
+lit. f DSGVO. Das berechtigte Interesse liegt in einer sicheren, zuverlässigen und
+effizienten Darstellung der Arbeitsgruppe im Internet.
+
+### 4.4 Rolle von GitHub und Empfänger
+
+GitHub verarbeitet die Verbindungsdaten, um seinen Hosting-Dienst zu erbringen, und
+gemäß seiner eigenen Datenschutzerklärung, um die Sicherheit und Integrität der Website
+und seines Dienstes zu gewährleisten. Soweit GitHub Daten zu eigenen Zwecken verarbeitet,
+ist GitHub für diese Verarbeitung selbst verantwortlich. Der Verantwortliche dieser
+Website hat keinen Zugriff auf die Protokolldaten von GitHub, erhält keine Auswertungen
+davon und führt sie nicht mit anderen Daten zusammen. GitHub kann zur Erbringung seines
+Dienstes Unterauftragnehmer einsetzen (zum Beispiel für die Auslieferung von Inhalten).
+
+### 4.5 Übermittlung in die Vereinigten Staaten
+
+GitHub verarbeitet Daten in den Vereinigten Staaten. Die Europäische Kommission hat für
+die Vereinigten Staaten einen Angemessenheitsbeschluss für Unternehmen erlassen, die nach
+dem EU-U.S. Data Privacy Framework zertifiziert sind (Durchführungsbeschluss (EU)
+2023/1795 der Kommission vom 10. Juli 2023). GitHub, Inc. verfügt über eine eigene
+Zertifizierung nach dem EU-U.S. Data Privacy Framework. Die Übermittlung erfolgt daher
+auf Grundlage von Art. 45 DSGVO. Bitte beachten Sie, dass Behörden in den Vereinigten
+Staaten trotz dieser Garantien unter bestimmten Voraussetzungen Zugriff auf dort
+gespeicherte Daten haben können.
+
+### 4.6 Speicherdauer
+
+Die Speicherdauer der Protokolldaten wird von GitHub festgelegt. Der Verantwortliche
+dieser Website hat darauf keinen Einfluss.
+
+### 4.7 Weitere Informationen
+
+[GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)  
+[About GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
+
+### 4.8 Widerspruchsmöglichkeit
+
+Ohne diese Verarbeitung ist die Bereitstellung der Website technisch nicht möglich. Sie
+können der Verarbeitung jedoch nach Art. 21 DSGVO widersprechen (siehe Abschnitt 11).
+
+## 5. Verschlüsselte Verbindung
+
+Diese Website wird ausschließlich über eine verschlüsselte Verbindung (HTTPS, TLS)
+ausgeliefert. Sie erkennen dies an dem „https://" am Anfang der Adresse und an dem
+Schloss-Symbol in Ihrem Browser. Die Verschlüsselung verhindert, dass Dritte die Daten
+mitlesen können, die Sie von dieser Website abrufen.
+
+## 6. Keine Cookies, kein Tracking und keine Inhalte Dritter
+
+Diese Website setzt keine Cookies. Sie verwendet keine Webanalyse (wie Google Analytics),
+keine Tracking-Pixel, keine Werbung, keine Social-Media-Plugins und keine eingebetteten
+Inhalte anderer Anbieter, etwa Videos oder Karten. Insbesondere sind die Schriftarten
+(Barlow und Roboto Mono), die Icons (Font Awesome) und alle Skripte auf dieser Website
+selbst gespeichert und werden vom selben Server ausgeliefert wie die Seiten. Ihr Browser
+baut daher während des Besuchs dieser Website keine Verbindungen zu anderen Servern auf,
+etwa zu Google Fonts.
+
+Es findet kein Profiling und keine automatisierte Entscheidungsfindung im Sinne von
+Art. 22 DSGVO statt.
+
+## 7. Einstellung heller/dunkler Modus (lokaler Speicher in Ihrem Browser)
+
+Unten auf jeder Seite befindet sich ein Schalter für eine helle oder dunkle Darstellung.
+Wenn Sie ihn verwenden, wird Ihre Wahl („dark-mode": true oder false) im lokalen Speicher
+(Local Storage) Ihres Browsers gespeichert, damit die Website die gewählte Darstellung
+beibehält, wenn Sie zurückkehren oder die Seite wechseln. Diese Information wird nur auf
+Ihrem Gerät gespeichert. Sie wird weder an die Website noch an andere Empfänger
+übermittelt und enthält keine weiteren Informationen über Sie.
+
+Die Speicherung erfolgt nur, wenn Sie den Schalter aktiv betätigen. Sie ist unbedingt
+erforderlich, um den von Ihnen ausdrücklich gewünschten Anzeigemodus bereitzustellen;
+eine Einwilligung ist daher nicht erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG). Sie können die
+Einstellung jederzeit löschen, indem Sie die Website-Daten in den Einstellungen Ihres
+Browsers entfernen.
+
+## 8. Links zu anderen Websites
+
+Diese Website enthält Links zu Websites anderer Anbieter, zum Beispiel zu
+Zeitschriftenartikeln (über die DOI), ORCID, Google Scholar, PubMed und der Website der
+Constructor University. Daten werden an diese Anbieter erst übermittelt, wenn Sie einen
+Link anklicken. Ab diesem Zeitpunkt ist der Anbieter der verlinkten Website für die
+Verarbeitung Ihrer Daten verantwortlich, und es gilt dessen Datenschutzerklärung.
+
+## 9. Kontakt per E-Mail
+
+Sie können uns per E-Mail kontaktieren. In diesem Fall verarbeiten wir Ihre
+E-Mail-Adresse, gegebenenfalls Ihren Namen, den Inhalt Ihrer Nachricht sowie Datum und
+Uhrzeit des Versands, um Ihre Anfrage zu beantworten und für etwaige Rückfragen.
+
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn Ihre Anfrage mit der Erfüllung eines
+Vertrags oder mit vorvertraglichen Maßnahmen zusammenhängt (zum Beispiel einer Bewerbung
+um eine Stelle in der Arbeitsgruppe). In allen anderen Fällen ist Rechtsgrundlage Art. 6
+Abs. 1 lit. f DSGVO; das berechtigte Interesse liegt in der Beantwortung der an uns
+gerichteten Anfragen.
+
+Die auf dieser Website angegebene E-Mail-Adresse wird von der Constructor University
+Bremen gGmbH bereitgestellt. An sie gesendete E-Mails werden daher im E-Mail-System der
+Universität empfangen und gespeichert, das die Universität in eigener Verantwortung
+betreibt.
+
+Wir löschen Ihre Daten, sobald sie für den Zweck, zu dem sie erhoben wurden, nicht mehr
+erforderlich sind, in der Regel nach Erledigung Ihrer Anfrage, sofern keine gesetzlichen
+Aufbewahrungsfristen eine längere Speicherung erfordern. Bitte senden Sie keine
+besonders schutzwürdigen Daten (etwa Gesundheitsdaten) per unverschlüsselter E-Mail.
+
+## 10. Auf dieser Website genannte Personen
+
+### 10.1 Mitglieder der Arbeitsgruppe
+
+Diese Website zeigt die Namen, Funktionen und, soweit vorhanden, Fotos und Kurzbiografien
+der Mitglieder der Arbeitsgruppe. Diese Angaben werden nur mit Einwilligung der
+betroffenen Person veröffentlicht (Art. 6 Abs. 1 lit. a DSGVO). Die Einwilligung kann
+jederzeit mit Wirkung für die Zukunft durch eine Nachricht an den Verantwortlichen
+widerrufen werden; die betreffenden Angaben werden dann umgehend von der Website
+entfernt. Durch den Widerruf wird die Rechtmäßigkeit der bis dahin erfolgten
+Verarbeitung nicht berührt.
+
+### 10.2 Autorinnen und Autoren in der Publikationsliste
+
+Die Publikationsliste enthält die Namen der Autorinnen, Autoren und Mitautoren
+wissenschaftlicher Veröffentlichungen. Diese Daten wurden nicht bei den betroffenen
+Personen erhoben; daher werden gemäß Art. 14 DSGVO folgende Informationen gegeben:
+
+- **Kategorien von Daten:** Namen der Autorinnen und Autoren, wie im veröffentlichten
+  bibliografischen Datensatz angegeben, zusammen mit Titel, Zeitschrift, Datum und DOI
+  der Veröffentlichung.
+- **Quelle:** öffentlich zugängliche bibliografische Quellen, nämlich der ORCID-Eintrag
+  von Sebastian Springer, Crossref (über die DOI der jeweiligen Veröffentlichung) und
+  PubMed. Die Daten werden durch ein automatisiertes Verfahren abgerufen, das auf den
+  Servern von GitHub läuft; Daten von Besucherinnen und Besuchern der Website sind daran
+  nicht beteiligt.
+- **Zweck:** vollständige und überprüfbare Darstellung der wissenschaftlichen Ergebnisse
+  der Arbeitsgruppe.
+- **Rechtsgrundlage:** Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse liegt in der
+  Dokumentation der Forschungsergebnisse der Arbeitsgruppe. Die Daten wurden von den
+  Autorinnen und Autoren bereits in einem wissenschaftlichen Zusammenhang veröffentlicht,
+  und ihre Auflistung entspricht der üblichen akademischen Praxis.
+- **Speicherdauer:** solange die Veröffentlichung auf dieser Website aufgeführt ist.
+
+Mitautorinnen und Mitautoren können der Nennung ihres Namens jederzeit durch eine
+Nachricht an den Verantwortlichen widersprechen (Art. 21 DSGVO).
+
+## 11. Ihre Rechte
+
+Sie haben in Bezug auf Ihre personenbezogenen Daten folgende Rechte:
+
+- **Recht auf Auskunft** (Art. 15 DSGVO): Sie können Auskunft darüber verlangen, ob und
+  welche personenbezogenen Daten wir über Sie verarbeiten.
+- **Recht auf Berichtigung** (Art. 16 DSGVO): Sie können die Berichtigung unrichtiger und
+  die Vervollständigung unvollständiger Daten verlangen.
+- **Recht auf Löschung** (Art. 17 DSGVO): Sie können die Löschung Ihrer Daten verlangen,
+  soweit keine gesetzliche Aufbewahrungspflicht und kein anderer rechtlicher Grund für
+  ihre weitere Verarbeitung besteht.
+- **Recht auf Einschränkung der Verarbeitung** (Art. 18 DSGVO): Sie können verlangen,
+  dass die Verarbeitung Ihrer Daten eingeschränkt wird.
+- **Recht auf Datenübertragbarkeit** (Art. 20 DSGVO): Sie können verlangen, die von Ihnen
+  bereitgestellten Daten in einem strukturierten, gängigen und maschinenlesbaren Format
+  zu erhalten.
+- **Recht auf Widerruf einer Einwilligung** (Art. 7 Abs. 3 DSGVO): Sie können eine
+  erteilte Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen.
+
+**Widerspruchsrecht (Art. 21 DSGVO).** Soweit wir Ihre Daten auf Grundlage von Art. 6
+Abs. 1 lit. f DSGVO verarbeiten, haben Sie das Recht, aus Gründen, die sich aus Ihrer
+besonderen Situation ergeben, jederzeit Widerspruch gegen diese Verarbeitung einzulegen.
+Wir verarbeiten Ihre Daten dann nicht mehr, es sei denn, wir können zwingende
+schutzwürdige Gründe für die Verarbeitung nachweisen, die Ihre Interessen, Rechte und
+Freiheiten überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder
+Verteidigung von Rechtsansprüchen.
+
+Zur Ausübung Ihrer Rechte genügt eine formlose Nachricht an die in Abschnitt 1
+genannten Kontaktdaten.
+
+## 12. Beschwerderecht bei einer Aufsichtsbehörde
+
+Unbeschadet anderer Rechtsbehelfe haben Sie das Recht auf Beschwerde bei einer
+Datenschutz-Aufsichtsbehörde (Art. 77 DSGVO), insbesondere in dem Mitgliedstaat Ihres
+gewöhnlichen Aufenthaltsorts, Ihres Arbeitsplatzes oder des Orts des mutmaßlichen
+Verstoßes. Die Aufsichtsbehörde für das Land Bremen, in dem sich die Anschrift dieser
+Website befindet, ist:
+
+Der Landesbeauftragte für Datenschutz und Informationsfreiheit der Freien Hansestadt Bremen  
+Georgstraße 122–124  
+27570 Bremerhaven  
+Deutschland  
+E-Mail: [office@datenschutz.bremen.de](mailto:office@datenschutz.bremen.de)  
+Web: [datenschutz.bremen.de](https://www.datenschutz.bremen.de)
+
+## 13. Pflicht zur Bereitstellung von Daten
+
+Sie sind nicht verpflichtet, personenbezogene Daten bereitzustellen. Ohne die in
+Abschnitt 4 beschriebenen technischen Verbindungsdaten kann die Website jedoch nicht an
+Ihren Browser ausgeliefert werden. Die Kontaktaufnahme per E-Mail ist freiwillig.
+
+## 14. Änderungen dieser Datenschutzerklärung
+
+Wir aktualisieren diese Datenschutzerklärung, wenn sich die Website oder die
+Verarbeitung von Daten ändert oder wenn Änderungen der Rechtslage dies erfordern. Es gilt
+die jeweils hier veröffentlichte Fassung.
+
+## 15. Sprachfassungen
+
+Diese Datenschutzerklärung liegt in deutscher und in englischer Sprache vor. Beide
+Fassungen haben denselben Inhalt; bei Abweichungen ist die deutsche Fassung maßgeblich.
+
+Stand: Dezember 2026
+
+---
+
+
+<a id="english"></a>
+
+[Deutsch](#deutsch) · **English**
+
+# Privacy notice
 
 This privacy notice informs you about the processing of personal data on this website,
 in accordance with Articles 13 and 14 of the EU General Data Protection Regulation
@@ -265,6 +562,9 @@ Contacting us by email is voluntary.
 We will update this privacy notice whenever the website or the processing of data
 changes, or when changes in the law require it. The version published here applies.
 
----
+## 15. Language versions
+
+This privacy notice is available in German and in English. Both versions have the same
+content; in case of any discrepancy, the German version prevails.
 
 As of: December 2026

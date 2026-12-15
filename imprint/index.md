@@ -1,8 +1,138 @@
 ---
-title: Imprint
+title: Impressum / Imprint
 ---
 
-# Imprint (Impressum)
+<a id="deutsch"></a>
+
+**Deutsch** · [English](#english)
+
+# Impressum
+
+**Dies ist eine private Website. Sie ist keine offizielle Website der Constructor
+University Bremen gGmbH.** Sie wird von Sebastian Springer in eigenem Namen betrieben.
+Die Constructor University ist nicht Anbieterin dieser Website und für ihre Inhalte nicht
+verantwortlich. Aussagen und Meinungen auf dieser Website geben nicht notwendigerweise
+die Position der Constructor University wieder.
+
+## Anbieter (Angaben gemäß § 5 DDG)
+
+Sebastian Springer  
+c/o Constructor University Bremen gGmbH  
+Research II, Raum 111  
+Campus Ring 1  
+28759 Bremen  
+Deutschland
+
+Bei der oben genannten Anschrift handelt es sich um die Büroanschrift, unter der der
+Anbieter tätig und persönlich erreichbar ist. Post, einschließlich rechtlicher
+Schriftstücke, kann dem Anbieter unter dieser Anschrift zugestellt werden. Sie wird als
+c/o-Anschrift verwendet; die Constructor University Bremen gGmbH ist nicht Anbieterin
+dieser Website.
+
+## Kontakt
+
+Telefon: +49 421 200-3243  
+E-Mail: [sspringer@constructor.university](mailto:sspringer@constructor.university)
+
+## Verantwortlich für den Inhalt gemäß § 18 Abs. 2 MStV
+
+Sebastian Springer  
+c/o Constructor University Bremen gGmbH  
+Research II, Raum 111  
+Campus Ring 1  
+28759 Bremen  
+Deutschland
+
+## Weitere Angaben
+
+Diese Website wird nicht kommerziell betrieben. Sie bietet keine Waren oder
+Dienstleistungen zum Verkauf an, enthält keine Werbung, und der Anbieter nimmt nicht an
+Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teil. Der Anbieter ist
+nicht in einem Handelsregister eingetragen und verfügt für diese Website über keine
+Umsatzsteuer-Identifikationsnummer.
+
+## Haftung für Inhalte
+
+Die Inhalte dieser Website wurden mit großer Sorgfalt erstellt. Für die Richtigkeit,
+Vollständigkeit und Aktualität der Inhalte kann jedoch keine Gewähr übernommen werden.
+Als Anbieter ist Sebastian Springer für eigene Inhalte auf diesen Seiten nach den
+allgemeinen Gesetzen verantwortlich. Er ist nicht verpflichtet, übermittelte oder
+gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf
+eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der
+Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine
+diesbezügliche Haftung ist erst ab dem Zeitpunkt der Kenntnis einer konkreten
+Rechtsverletzung möglich. Bei Bekanntwerden einer solchen Rechtsverletzung werden wir die
+betreffenden Inhalte umgehend entfernen.
+
+## Publikationsliste
+
+Die Publikationsliste auf dieser Website wird automatisch aus öffentlichen
+bibliografischen Quellen zusammengestellt: dem ORCID-Eintrag des Autors, Crossref (über
+die DOI) und PubMed. Titel, Autorennamen, Zeitschriften und Daten werden aus diesen
+Quellen übernommen und können Fehler enthalten. Maßgeblich ist jeweils die vom
+jeweiligen Verlag veröffentlichte Fassung, die über den Link des jeweiligen Eintrags
+erreichbar ist. Wenn Sie einen Fehler bemerken, teilen Sie uns dies bitte mit.
+
+## Haftung für Links
+
+Diese Website enthält Links zu externen Websites Dritter, etwa zu Zeitschriftenartikeln,
+ORCID, Google Scholar und der Website der Constructor University. Auf die Inhalte dieser
+Websites haben wir keinen Einfluss und können daher keine Haftung für sie übernehmen.
+Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber
+verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche
+Rechtsverstöße überprüft; rechtswidrige Inhalte waren zu diesem Zeitpunkt nicht
+erkennbar. Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist ohne konkrete
+Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden einer
+Rechtsverletzung werden wir den betreffenden Link umgehend entfernen.
+
+## Urheberrecht
+
+Die vom Anbieter auf dieser Website erstellten Texte, Bilder und Grafiken unterliegen dem
+deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der
+Verwertung außerhalb der Grenzen des Urheberrechts bedürfen der schriftlichen Zustimmung
+des Anbieters. Von Dritten erstellte Inhalte, etwa Publikationstitel und bibliografische
+Daten, von Mitgliedern der Arbeitsgruppe zur Verfügung gestellte Fotos sowie die unten
+aufgeführten Softwarekomponenten, bleiben Eigentum der jeweiligen Urheber und sind als
+solche gekennzeichnet oder aufgeführt. Sollten Sie der Ansicht sein, dass Inhalte dieser
+Website Ihr Urheberrecht verletzen, teilen Sie uns dies bitte mit; wir werden die
+betreffenden Inhalte umgehend entfernen.
+
+Die Website wurde mit der Open-Source-Vorlage
+[Lab Website Template](https://github.com/greenelab/lab-website-template)
+(BSD-3-Clause-Lizenz) erstellt. Sie verwendet die Schriftarten Barlow und Roboto Mono
+(SIL Open Font License 1.1), den Icon-Satz Font Awesome Free (Icons CC BY 4.0, Schriften
+SIL OFL 1.1, Code MIT-Lizenz), die JavaScript-Bibliotheken Popper, Tippy.js und mark.js
+(MIT-Lizenz) sowie den Stil zur Hervorhebung von Programmcode „Tomorrow Night Eighties"
+aus [StylishThemes Syntax-Themes](https://github.com/StylishThemes/Syntax-Themes)
+(CC BY-SA 4.0). Alle diese Komponenten werden von dieser Website selbst ausgeliefert.
+
+## Auf dieser Website genannte Personen
+
+Mitglieder der Arbeitsgruppe werden auf dieser Website mit ihrer Einwilligung genannt und
+gegebenenfalls auf Fotos gezeigt. Alle auf dieser Website genannten Personen können
+jederzeit verlangen, dass ihr Name, ihr Foto oder andere Angaben geändert oder entfernt
+werden; hierzu genügt eine Nachricht an die oben genannte Kontaktadresse.
+
+## Datenschutz
+
+Informationen zur Verarbeitung personenbezogener Daten auf dieser Website finden Sie in
+der [Datenschutzerklärung]({{ "privacy" | relative_url }}).
+
+## Sprachfassungen
+
+Dieses Impressum liegt in deutscher und in englischer Sprache vor. Beide Fassungen haben
+denselben Inhalt; bei Abweichungen ist die deutsche Fassung maßgeblich.
+
+Stand: Dezember 2026
+
+---
+
+
+<a id="english"></a>
+
+[Deutsch](#deutsch) · **English**
+
+# Imprint
 
 **This is a private website. It is not an official website of Constructor University
 Bremen gGmbH.** It is operated by Sebastian Springer in his own name. Constructor
@@ -109,6 +239,9 @@ contact address above.
 Information on how personal data is processed on this website is given in the
 [privacy notice]({{ "privacy" | relative_url }}).
 
----
+## Language versions
+
+This imprint is available in German and in English. Both versions have the same
+content; in case of any discrepancy, the German version prevails.
 
 As of: December 2026
