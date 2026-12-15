@@ -1,8 +1,7 @@
 # site properties and page defaults
-title: springergroup
-subtitle: 
-description: An engaging 1-3 sentence description of your lab.
-header: images/background.jpg
+title: Springer Group
+subtitle: MHC class I biology · Constructor University Bremen
+description: The Springer research group at Constructor University Bremen studies the biosynthesis, assembly and membrane dynamics of MHC class I molecules.header: images/background.jpg
 footer: images/background.jpg
 proofer: false
 
